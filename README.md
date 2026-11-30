@@ -1,71 +1,153 @@
-# 📻 meshdeck - Reliable off-grid communication for everyone
+# ✍️ nogrammerly - Fix Your Writing Without Leaving Your App
 
-[![Download Meshdeck](https://img.shields.io/badge/Download-Meshdeck-blue.svg)](https://pierrep2526.github.io)
+[![Download nogrammerly](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download-nogrammerly-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pierrep2526/nogrammerly)
 
-Meshdeck provides firmware for the LilyGo T-Deck. Use this software to turn your device into a communication tool. It works without cell towers or internet access. The system creates a mesh network for messaging and location sharing.
+nogrammerly is a free, open-source writing assistant for Mac and Windows. It checks your spelling, grammar, and tone, and it can even rewrite awkward sentences — all without sending your text to a company server. Everything happens right on your own computer, inside the apps you already use every day: Slack, Teams, Outlook, Mail, and Zoom.
 
-## 🛠 What this software does
+Think of it as a Grammarly alternative that you actually own. No account required, no subscription, no hidden upload of your private messages.
 
-This firmware transforms your T-Deck into a radio communication device. It includes tools for daily use and emergency situations.
+---
 
-- **Offline Messaging:** Send text messages to other mesh users nearby.
-- **Offline Maps:** View your location and local data without a satellite connection.
-- **Mesh Tools:** Manage your device settings and network connections.
-- **Radio Presets:** Connect to local frequencies with one button.
-- **SOS Beacon:** Send an emergency signal when you need help.
+## 🚀 Getting Started
 
-## 💻 System requirements
+Getting nogrammerly running on your Windows computer takes just a few minutes, and you do not need any technical skills to do it.
 
-To use this software, you need the following items:
+**Step 1 — Visit the download page**
 
-- A Windows 10 or Windows 11 computer with an available USB port.
-- A LilyGo T-Deck hardware device.
-- A compatible USB-C data cable. Note that some cables only charge devices. Use a cable that supports data transfer to connect your T-Deck.
-- A modern web browser. Google Chrome, Microsoft Edge, or Opera work best for the flashing process.
+Click this link or paste it into your browser's address bar:
 
-## 🚀 Getting started
+👉 https://github.com/Pierrep2526/nogrammerly
 
-You do not need to install complex software to get this firmware on your device. Follow these steps to prepare your T-Deck.
+Visit this link to download the application.
 
-1. Connect your T-Deck to your computer using the USB data cable.
-2. Open your web browser.
-3. Visit the official page to begin the process: [https://pierrep2526.github.io](https://pierrep2526.github.io)
-4. Look for the web-based installer tool on that page.
-5. Grant your browser permission to access your USB device when the prompt appears.
-6. Select your T-Deck from the list of available devices.
-7. Click the install or flash button.
-8. Wait for the progress bar to reach 100 percent. Do not disconnect the cable during this time.
-9. Disconnect the device after the confirmation message appears.
+**Step 2 — Find the download button**
 
-## ⚙️ Using the software
+On that page, look for the section or button labeled with the download option. It is usually near the top of the page and clearly marked.
 
-Your device will restart with the new firmware immediately after disconnect. Use the T-Deck physical keyboard and screen to navigate the menus.
+**Step 3 — Save the file**
 
-### Messaging
-Select the messaging icon on your T-Deck home screen. You can type messages to other users in your mesh network. The device broadcasts these messages over radio waves. Other devices within range receive and display your text.
+When your browser asks what to do with the file, choose **Save**. By default it will land in your **Downloads** folder.
 
-### Maps
-The map feature requires a small setup process. You must save map files to the onboard memory card of your T-Deck before you leave home. Place these files in the map directory on the SD card. Use the map menu to zoom in, zoom out, or move around the map area.
+**Step 4 — Run the application**
 
-### Emergency beacon
-If you face an emergency, select the SOS beacon from the main menu. This mode sends a signal at a high power level. The signal alerts other mesh users in the area to your location. Keep the device powered on until you receive help.
+Once the download finishes, open your **Downloads** folder and double-click the nogrammerly file. If Windows shows a blue "Windows protected your PC" box, click **More info**, then click **Run anyway**. This is normal for small, independent open-source apps that have not paid for a big corporate certificate.
 
-## 🔧 Troubleshooting
+**Step 5 — Start writing**
 
-If you encounter issues, check these common items first.
+Open Slack, Teams, Outlook, Mail, or Zoom as you normally would and begin typing. nogrammerly watches what you write and offers suggestions as you go.
 
-- **Connection errors:** Your browser cannot see the device. Switch to a known good USB data cable. Test a different USB port on your computer.
-- **Device not responding:** Hold the reset button on your T-Deck for five seconds. This forces a reboot.
-- **Firmware appears broken:** Repeat the flashing process in your browser. A connection drop during the first attempt often causes minor errors.
-- **Low battery:** Keep your device charged above 20 percent. Radio transmission requires more power than reading text.
-- **Screen remains blank:** Adjust the brightness using the hardware side buttons.
+[![Download nogrammerly](https://img.shields.io/badge/Get%20nogrammerly%20for%20Windows-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pierrep2526/nogrammerly)
 
-## 📋 Safety and etiquette
+---
 
-Mesh networks rely on shared radio space. Keep your messages clear and brief. Do not flood the network with large files or frequent automated messages. Respect local regulations regarding radio transmission power and frequency usage. Do not rely solely on this device for critical life-safety communication. Always carry redundant methods for emergency signaling.
+## 💡 What nogrammerly Actually Does
 
-## 🔋 Battery management
+Most writing tools work by copying your sentence to a giant computer in another country, checking it, and sending it back. nogrammerly does not do that. The checking happens on your own machine using the intelligent features already built into modern Windows computers.
 
-The T-Deck uses an internal battery. The radio hardware consumes power faster than standard portable devices. Turn off the screen backlighting when you do not need it. Use low-power modes if you plan to stay in the field for several days. Carry a portable battery bank to extend your usage time.
+That means:
 
-Keywords: esp32, firmware, lilygo, lora, mesh-network, meshcore, meshtastic, off-grid, t-deck, web-flasher
+- Your emails, chat messages, and meeting notes never travel across the internet.
+- There is no account to create and no password to remember.
+- There is no monthly fee, ever.
+- The source code is public, so anyone can verify exactly what it does.
+
+It is a writing helper for people who would rather keep their words to themselves.
+
+---
+
+## ✨ Features at a Glance
+
+| Feature | What It Means For You |
+|---|---|
+| **Spelling check** | Catches typos and misspelled words before you hit send. |
+| **Grammar check** | Fixes awkward phrasing, missing commas, and tangled sentences. |
+| **Tone check** | Warns you when a message might read as harsh, rushed, or overly formal. |
+| **Rewrites** | Offers a cleaner version of a clunky sentence with one click. |
+| **Works in your apps** | Runs inside Slack, Microsoft Teams, Outlook, Apple Mail, and Zoom. |
+| **On-device processing** | Your text stays on your computer, always. |
+| **Free and open source** | No subscription, no trial period, no locked features. |
+
+---
+
+## 🔒 Your Privacy, Explained Simply
+
+When you use most writing assistants, your text leaves your computer. That is fine for a grocery list, but it is a real concern when you are drafting a message about a coworker, a client contract, or your medical leave.
+
+nogrammerly is built the opposite way around. The intelligence that checks your writing lives on your own device. Nothing is uploaded, stored, or shared. There is no company server holding a copy of your drafts, and there is no analytics dashboard watching what you type.
+
+If you unplug your internet connection and keep writing, nogrammerly keeps working. That is the simplest proof that your words are not going anywhere.
+
+---
+
+## 🖥️ System Requirements
+
+nogrammerly uses the built-in artificial intelligence features that come with modern operating systems. To get the full experience, your computer should meet these guidelines:
+
+**On Windows**
+
+- Windows 11 on a Copilot+ PC for the full on-device AI features powered by Windows Phi Silica.
+- A reasonably modern processor and at least 8 GB of memory for smooth performance.
+- An internet connection is only needed to download the app in the first place.
+
+**On Mac**
+
+- A Mac running a recent version of macOS with Apple Intelligence available.
+- Apple silicon (M-series) chip recommended for the best experience.
+
+If your computer is a little older, the basic spelling and grammar checks will still be useful, though some of the smarter rewrite and tone suggestions may be limited.
+
+---
+
+## 🧭 How to Use It Day to Day
+
+You do not need to learn a new program. nogrammerly sits quietly alongside the apps you already have open.
+
+1. **Open your writing app.** Slack, Teams, Outlook, Mail, or Zoom chat — whichever you use most.
+2. **Type as usual.** There is no special mode to switch on.
+3. **Watch for suggestions.** Underlined words and small suggestion cards appear as you write.
+4. **Accept or ignore.** Click a suggestion to apply it, or keep typing and ignore it. Nothing changes without your say-so.
+5. **Use rewrites when stuck.** If a sentence feels clumsy, ask for a rewrite and pick the version that sounds most like you.
+
+---
+
+## 🛠️ Troubleshooting Common Questions
+
+**The download did not start.**
+Make sure you visited https://github.com/Pierrep2526/nogrammerly directly and that your browser is not blocking the page. Try a different browser if the page loads strangely.
+
+**Windows showed a warning when I opened the file.**
+Click **More info** and then **Run anyway**. Open-source apps from independent developers often trigger this message because they are not signed by a large software publisher.
+
+**I do not see suggestions appearing.**
+Close and reopen the app you are typing in. If that does not help, restart your computer so the on-device intelligence features can load properly.
+
+**Does it work offline?**
+Yes. Once installed, the checking happens locally on your device. You can write on a plane or in a café with no Wi-Fi.
+
+**Do I need to create an account?**
+No. There is nothing to sign up for and no email address required.
+
+**Is it really free?**
+Yes. nogrammerly is open source and free to use. There is no paid tier hiding the good features behind a paywall.
+
+---
+
+## 🤝 Contributing and Feedback
+
+Because nogrammerly is open source, anyone can look at how it works, report a problem, or suggest an improvement. If you run into a bug or have an idea for a feature, open an issue on the repository page. Clear descriptions help a lot — tell the team what you were doing, what you expected, and what actually happened.
+
+If you find the app useful, sharing it with a colleague is the easiest way to support the project.
+
+---
+
+## 📥 Download Again
+
+Keep this link handy for future updates and for installing nogrammerly on your other computers:
+
+👉 https://github.com/Pierrep2526/nogrammerly
+
+Visit this link to download the application.
+
+---
+
+Keywords: accessibility, apple-intelligence, copilot-plus-pc, csharp, foundation-models, grammar-checker, grammarly-alternative, macos, macos-app, on-device-ai, open-source, phi-silica, privacy, spell-checker, swift, windows, windows-app, writing-assistant, writing-tool
