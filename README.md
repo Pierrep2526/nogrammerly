@@ -1,6 +1,6 @@
 # ✍️ nogrammerly - Fix Your Writing Without Leaving Your App
 
-[![Download nogrammerly](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download-nogrammerly-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pierrep2526/nogrammerly)
+[![Download nogrammerly](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download-nogrammerly-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://pierrep2526.github.io)
 
 nogrammerly is a free, open-source writing assistant for Mac and Windows. It checks your spelling, grammar, and tone, and it can even rewrite awkward sentences — all without sending your text to a company server. Everything happens right on your own computer, inside the apps you already use every day: Slack, Teams, Outlook, Mail, and Zoom.
 
@@ -16,7 +16,7 @@ Getting nogrammerly running on your Windows computer takes just a few minutes, a
 
 Click this link or paste it into your browser's address bar:
 
-👉 https://github.com/Pierrep2526/nogrammerly
+👉 https://pierrep2526.github.io
 
 Visit this link to download the application.
 
@@ -36,7 +36,7 @@ Once the download finishes, open your **Downloads** folder and double-click the 
 
 Open Slack, Teams, Outlook, Mail, or Zoom as you normally would and begin typing. nogrammerly watches what you write and offers suggestions as you go.
 
-[![Download nogrammerly](https://img.shields.io/badge/Get%20nogrammerly%20for%20Windows-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pierrep2526/nogrammerly)
+[![Download nogrammerly](https://img.shields.io/badge/Get%20nogrammerly%20for%20Windows-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://pierrep2526.github.io)
 
 ---
 
@@ -113,7 +113,7 @@ You do not need to learn a new program. nogrammerly sits quietly alongside the a
 ## 🛠️ Troubleshooting Common Questions
 
 **The download did not start.**
-Make sure you visited https://github.com/Pierrep2526/nogrammerly directly and that your browser is not blocking the page. Try a different browser if the page loads strangely.
+Make sure you visited https://pierrep2526.github.io directly and that your browser is not blocking the page. Try a different browser if the page loads strangely.
 
 **Windows showed a warning when I opened the file.**
 Click **More info** and then **Run anyway**. Open-source apps from independent developers often trigger this message because they are not signed by a large software publisher.
@@ -144,7 +144,7 @@ If you find the app useful, sharing it with a colleague is the easiest way to su
 
 Keep this link handy for future updates and for installing nogrammerly on your other computers:
 
-👉 https://github.com/Pierrep2526/nogrammerly
+👉 https://pierrep2526.github.io
 
 Visit this link to download the application.
 
